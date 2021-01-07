@@ -12,4 +12,9 @@ Launch node-peer for public beta
 
 ____
 
-## Apple-Pie 07 Jan 2021
+## ApplePie 07 Jan 2021
+* Set up dev enviornment
+* tsconfig, eslint, prettier
+* set up testing enviornment
+* github workkflow
+* pre-commit hooks
