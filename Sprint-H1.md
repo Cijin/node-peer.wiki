@@ -11,10 +11,14 @@ Launch node-peer for public beta
 ## End
 
 ____
+## Buns 11 Jan 2021
+* 1 PR Merged!
+* Set up a Node server
+* Establish a pipe
+* Get Established pipe
 
 ## ApplePie 07 Jan 2021
-* Set up dev enviornment
-* tsconfig, eslint, prettier
+* Set up dev enviornment: tsconfig, eslint, prettier
 * set up testing enviornment
 * github workkflow
 * pre-commit hooks
