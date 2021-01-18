@@ -11,6 +11,10 @@ Launch node-peer for public beta
 ## End
 
 ____
+## Cereal 18 Jan 2021
+* Set up a Node server
+* Establish a pipe
+
 ## Buns 11 Jan 2021
 * 1 PR Merged!
 * Set up a Node server
