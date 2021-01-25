@@ -15,7 +15,6 @@ ____
 ## Dates 25 Jan 2021
 * Set up a simple pipe
 * send stream over pipe
-
 * 2nd PR merged (node server is set up)
 
 ## Cereal 18 Jan 2021
