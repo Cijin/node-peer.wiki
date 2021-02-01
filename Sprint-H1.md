@@ -12,6 +12,10 @@ Launch node-peer for public beta
 
 ____
 
+## Eggplant 01 Feb 2021
+* send stream over pipe
+* 3nd PR merged (pipe server is set up, tests created)
+
 ## Dates 25 Jan 2021
 * Set up a simple pipe
 * send stream over pipe
