@@ -31,7 +31,7 @@ ____
 * Establish a pipe
 * Get Established pipe
 
-## ApplePie 07 Jan 2021
+## Applepie 07 Jan 2021
 * Set up dev enviornment: tsconfig, eslint, prettier
 * set up testing enviornment
 * github workkflow
