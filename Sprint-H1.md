@@ -11,6 +11,9 @@ Launch node-peer for public beta
 ## End
 
 ____
+## Fudge 15 Feb 2021
+* missed last week of sprint
+* make tests pass
 
 ## Eggplant 01 Feb 2021
 * send stream over pipe
